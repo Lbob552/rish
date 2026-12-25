@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rish for Android</title>
+<meta name="description" content="Rish is an app for bird keepers: breeding records, a genetics calculator and colour mutations spotted from a photo. Free test build for Android.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;800&family=Alegreya+Sans:wght@400;500;700&family=Markazi+Text:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf5f0,#120e0c);--ink:light-dark(#241814,#fbf3ec);--mute:light-dark(#6e625a,#b3a69d);--line:light-dark(#e4d6ca,#3a2f29);--red:light-dark(#c9351d,#ff6a4c);--on:light-dark(#fff,#1d0d08)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.5 "Alegreya Sans",system-ui,sans-serif}
+h1,h2,p,ol,dl,dd{margin:0;padding:0}
+main,footer{max-width:1060px;margin-inline:auto;padding-inline:max(5vw,20px)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(20px,5vw,72px);align-items:center;padding-block:clamp(28px,6vw,72px)}
+.top img{display:block;width:100%;height:auto}
+h1{font:800 clamp(64px,10vw,116px)/.9 Alegreya,serif;letter-spacing:-.02em;display:flex;align-items:baseline;gap:.22em;flex-wrap:wrap}
+h1 span{font:600 .72em/1 "Markazi Text",serif;color:var(--red);letter-spacing:0}
+.lead{font-size:clamp(21px,2.3vw,25px);line-height:1.36;margin-top:20px;max-width:26ch}
+.get{display:inline-block;margin-top:28px;background:var(--red);color:var(--on);font-weight:700;font-size:20px;text-decoration:none;border-radius:12px;padding:15px 26px}
+.get:hover{filter:brightness(1.08)}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.meta{margin-top:14px;color:var(--mute);font-size:17px;max-width:38ch}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px);border-top:1px solid var(--line);padding-block:clamp(32px,5vw,56px)}
+h2{font:800 30px/1.1 Alegreya,serif;margin-bottom:16px}
+dl{display:grid;gap:14px}dt{font-weight:700}dd{color:var(--mute)}
+ol{padding-left:1.2em;display:grid;gap:10px}li::marker{color:var(--red);font-weight:700}
+.note{margin-top:20px;color:var(--mute);font-size:17px}
+footer{border-top:1px solid var(--line);padding-block:24px 40px;color:var(--mute);font-size:17px}
+footer a{color:inherit;text-underline-offset:3px}
+@media(max-width:720px){.top{grid-template-columns:minmax(0,1fr)}.top img{max-width:320px;margin-inline:auto;order:-1}.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+  <section class="top">
+    <div>
+      <h1>Rish <span lang="ar" dir="rtl">ريش</span></h1>
+      <p class="lead">Keep your flock, plan your pairs and spot colour mutations from a photo.</p>
+      <a class="get" href="Rish-1.0.0.apk" download>Download for Android</a>
+      <p class="meta">Free test build. Version 1.0.0, 57 MB. Needs Android 8 or later on a 64-bit phone.</p>
+    </div>
+    <img src="birds.webp" width="802" height="900" alt="A rainbow feather surrounded by finches, a canary, a budgie, an owl and a macaw">
+  </section>
+  <section class="two">
+    <div>
+      <h2>What it does</h2>
+      <dl>
+        <div><dt>Flock and breeding</dt><dd>Birds, pairs and clutches, with hatch, fledge and wean countdowns.</dd></div>
+        <div><dt>Genetics</dt><dd>See the chicks to expect from any pair, across 20+ bird species.</dd></div>
+        <div><dt>Mutations from a photo</dt><dd>Worked out on your phone, with no internet needed.</dd></div>
+        <div><dt>Seven languages</dt><dd>English, Arabic, Spanish, Portuguese, French, Chinese and Hindi.</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h2>How to install</h2>
+      <ol>
+        <li>Tap Download for Android and open the file.</li>
+        <li>If Android asks, allow your browser to install apps.</li>
+        <li>Tap Install, then open Rish.</li>
+      </ol>
+      <p class="note">Android may warn you because this build isn't from Google Play. When the Play version comes out, you'll need to uninstall this one first, so turn on cloud backup if you add real birds.</p>
+    </div>
+  </section>
+</main>
+<footer>Made by <a href="https://lbob552.github.io/ehab-naga/">Ehab Naga</a>. Questions: <a href="mailto:ehabnaga1@gmail.com">ehabnaga1@gmail.com</a></footer>
+</body>
+</html>
